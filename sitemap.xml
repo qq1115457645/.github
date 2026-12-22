@@ -156,6 +156,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://openhutb.github.io/.github/tools/nas/</loc>
+         <lastmod>2026-12-22</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://openhutb.github.io/.github/tools/perf_mon/</loc>
          <lastmod>2026-12-22</lastmod>
          <changefreq>daily</changefreq>
